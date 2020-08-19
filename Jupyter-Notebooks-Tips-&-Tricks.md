@@ -26,6 +26,7 @@ Spatially-enabled data frames allow for manipulation of data within shapefiles a
 ESRI guides:
 * https://developers.arcgis.com/python/guide/introduction-to-the-spatially-enabled-dataframe/
 * https://developers.arcgis.com/python/guide/visualizing-data-with-the-spatially-enabled-dataframe/
+* https://developers.arcgis.com/python/guide/spatially-enabled-dataframe-advanced-topics/
 
 Connecting to shapefile:
 ```python
