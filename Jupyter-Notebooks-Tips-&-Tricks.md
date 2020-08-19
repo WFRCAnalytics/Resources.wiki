@@ -1,21 +1,51 @@
 # Data Frames
 
-Aggregating Based on Select Fields
->     #group by Institution, Site, and ZIP5 and aggregate BaseDistribution to number of records (np.size) and sum (np.sum)
->     df_BD_rows_IS_ZC.groupby(['Institution','Site','ZIP5']).agg({'BaseDistribution': [np.size, np.sum]})
+Aggregating Based on Select Fields:
+```python
+#group by Institution, Site, and ZIP5 and aggregate BaseDistribution to number of records (np.size) and sum (np.sum)
+df_BD_rows_IS_ZC.groupby(['Institution','Site','ZIP5']).agg({'BaseDistribution': [np.size, np.sum]})
+```
 
-# Spatially Enabled Data Frames
-Spatially enabled data frames allow for manipulation of data within shapefiles and feature classes as if they were pandas data frames while still retaining geographic information. 
+# Spatially-Enabled Data Frames
+Spatially-enabled data frames allow for manipulation of data within shapefiles and feature classes as if they were pandas data frames while still retaining geographic information. 
 
 ESRI Guides:
 * https://developers.arcgis.com/python/guide/introduction-to-the-spatially-enabled-dataframe/
 * https://developers.arcgis.com/python/guide/visualizing-data-with-the-spatially-enabled-dataframe/
 
 Connecting to Shapefile:
->     zip_shp = working_directory + r"\ZIPCode\ZIPCode.shp"
->     sdf_zip = pd.DataFrame.spatial.from_featureclass(zip_shp)
+```python
+import pandas as pd
+import os
 
-Visualizing a SEDF
+working_directory = os.getcwd()
+zip_shp = os.path.join(working_directory, r"\ZIPCode\ZIPCode.shp")
+sdf_zip = pd.DataFrame.spatial.from_featureclass(zip_shp)
+```
+
+Visualizing a SDF:
+```python
+#import arcgis libraries
+from arcgis.gis import *
+gis = GIS()
+
+#create map1 with zoom set to Salt Lake (any city or place name can be used)
+map1 = gis.map('Salt Lake')
+
+#plot uofu main campus base distribution using class breaks and blue colors
+sdf_zip_uumain.spatial.plot(map_widget = map1,
+                            renderer_type='c', # specify the classes renderer using its notation 'c'
+                            method='esriClassifyNaturalBreaks',  # classification algorithm
+                            class_count=5,  # choose the number of classes            
+                            col='BD_Share',  # numeric column to classify
+                            cmap='Blues',  # color map to pick colors from for each class
+                            alpha=0.7  # specify opacity
+                            )
+#display the map
+map1
+
+
+```
 
 Examples:
 * College Enrollment Comparison: https://github.com/WFRCAnalytics/College-Enrollment-2020/blob/master/Enrollment%20Data%202020.ipynb
