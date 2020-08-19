@@ -37,7 +37,7 @@ zip_shp = os.path.join(working_directory, r"\ZIPCode\ZIPCode.shp")
 sdf_zip = pd.DataFrame.spatial.from_featureclass(zip_shp)
 ```
 
-Visualizing a SDF:
+Visualizing a Spatially-Enabled Data Frame:
 ```python
 #import arcgis libraries
 from arcgis.gis import *
