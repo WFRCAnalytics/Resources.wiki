@@ -34,7 +34,7 @@ import pandas as pd
 import os
 
 working_directory = os.getcwd()
-zip_shp = os.path.join(working_directory, r"\ZIPCode\ZIPCode.shp")
+zip_shp = os.path.join(working_directory, r"ZIPCode\ZIPCode.shp")
 sdf_zip = pd.DataFrame.spatial.from_featureclass(zip_shp)
 ```
 
