@@ -1,12 +1,18 @@
-Contents\
-[Pandas](#pandas)\
-[Data Frames](#data-frames)\
-[Seaborn](#seaborn)
+# Table of Contents
+* [Pandas](#pandas)
+  - [Data Frames](#data-frames)
+  - [Spatially-Enabled Data Frames](#spatially-enabled-data-frames)
+* [Seaborn](#seaborn)
 
 
 # Pandas
 
 ## Data Frames
+
+Show all columns in a table:
+```python
+pd.options.display.max_columns = None
+```
 
 Aggregating Based on Select Columns:
 ```python
