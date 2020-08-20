@@ -65,7 +65,7 @@ working_directory = os.getcwd()
 shp = os.path.join(working_directory, r"ZIPCode\ZIPCode.shp")
 sdf = pd.DataFrame.spatial.from_featureclass(shp)
 
-#plot zip shapefile using class breaks and blue colors for 'columnname' field
+#plot sdf using class breaks and blue colors for 'columnname' field
 #layer will be added to 'map1' above
 sdf.spatial.plot(map_widget = map1,
                  renderer_type='c', # specify the classes renderer using its notation 'c'
