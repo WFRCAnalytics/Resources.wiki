@@ -28,7 +28,7 @@ ESRI guides:
 * https://developers.arcgis.com/python/guide/visualizing-data-with-the-spatially-enabled-dataframe/
 * https://developers.arcgis.com/python/guide/spatially-enabled-dataframe-advanced-topics/
 
-Show simple basemap:
+Show simple basemap centered on Salt Lake Valley:
 ```python
 import pandas as pd
 import os
