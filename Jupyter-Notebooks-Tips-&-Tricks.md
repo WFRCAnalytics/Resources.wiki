@@ -31,7 +31,6 @@ ESRI guides:
 Show simple basemap centered on Salt Lake Valley:
 ```python
 import pandas as pd
-import os
 
 #import arcgis libraries
 from arcgis.gis import *
@@ -45,6 +44,8 @@ map1
 ```
 Connecting to a local shapefile and visualizing:
 ```python
+import os
+
 #create spatially-enabled data frame by using string variable (zip_shp) that includes full path and file name
 working_directory = os.getcwd()
 zip_shp = os.path.join(working_directory, r"ZIPCode\ZIPCode.shp")
