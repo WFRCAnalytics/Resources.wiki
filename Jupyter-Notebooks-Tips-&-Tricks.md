@@ -58,6 +58,7 @@ sdf_zip.spatial.plot(map_widget = map1,
                      cmap='Blues',  # color map to pick colors from for each class
                      alpha=0.7  # specify opacity
                      )
+
 #layer will be added to 'map1' above
 ```
 
