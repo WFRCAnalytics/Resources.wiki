@@ -2,8 +2,13 @@
 * [Pandas](#pandas)
   - [Data Frames](#data-frames)
   - [Spatially-Enabled Data Frames](#spatially-enabled-data-frames)
-* [iPyWidgets](#ipywidgets)
+* [Jupyter Widgets](#jupyter-widgets)
 * [Seaborn](#seaborn)
+
+# Jupyter Widgets
+
+Widgets for use in jupyter notebooks: https://ipywidgets.readthedocs.io/en/stable/.html
+
 
 # Pandas
 
@@ -70,11 +75,6 @@ map1.layout=Layout(height='700px')
 
 Examples:
 * College enrollment comparison: https://github.com/WFRCAnalytics/College-Enrollment-2020/blob/master/Enrollment%20Data%202020.ipynb
-
-# Jupyter Widgets
-
-Widgets for use in jupyter notebooks: https://ipywidgets.readthedocs.io/en/stable/.html
-
 
 # Seaborn
 Seaborn library is supposed to be easier to use than base matplotlib and makes nicer looking (non-spatial) plots\
