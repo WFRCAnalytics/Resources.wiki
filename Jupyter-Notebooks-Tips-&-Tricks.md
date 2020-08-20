@@ -28,7 +28,7 @@ ESRI guides:
 * https://developers.arcgis.com/python/guide/visualizing-data-with-the-spatially-enabled-dataframe/
 * https://developers.arcgis.com/python/guide/spatially-enabled-dataframe-advanced-topics/
 
-Connecting to shapefile:
+Connecting to a local shapefile or feature class:
 ```python
 import pandas as pd
 import os
