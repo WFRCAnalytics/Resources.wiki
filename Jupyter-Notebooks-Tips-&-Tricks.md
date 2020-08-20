@@ -37,6 +37,8 @@ import os
 from arcgis.gis import *
 gis = GIS()
 
+#center maps on Salt Lake
+#can put any place name or leave blank for entire world
 map1 = gis.map('Salt Lake')
 
 map1
