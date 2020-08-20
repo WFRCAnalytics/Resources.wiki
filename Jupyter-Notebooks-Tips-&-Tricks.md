@@ -45,6 +45,7 @@ map1
 ```
 Connecting to a local shapefile and visualizing:
 ```python
+#create spatially-enabled data frame by using string variable (zip_shp) that includes full path and file name
 working_directory = os.getcwd()
 zip_shp = os.path.join(working_directory, r"ZIPCode\ZIPCode.shp")
 sdf_zip = pd.DataFrame.spatial.from_featureclass(zip_shp)
