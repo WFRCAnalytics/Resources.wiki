@@ -40,6 +40,7 @@ gis = GIS()
 #create map1 that centers on Salt Lake (can replace 'Salt Lake' with any place name or leave blank for entire world)
 map1 = gis.map('Salt Lake')
 
+#show map1
 map1
 ```
 Connecting to a local shapefile and visualizing:
