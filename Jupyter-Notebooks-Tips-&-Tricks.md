@@ -41,25 +41,12 @@ map1 = gis.map('Salt Lake')
 
 map1
 ```
-Connecting to a local shapefile:
+Connecting to a local shapefile and visualizing:
 ```python
-import pandas as pd
-import os
-
-#import arcgis libraries
-from arcgis.gis import *
-gis = GIS()
-
 working_directory = os.getcwd()
 zip_shp = os.path.join(working_directory, r"ZIPCode\ZIPCode.shp")
 sdf_zip = pd.DataFrame.spatial.from_featureclass(zip_shp)
 ```
-
-Visualizing a spatially-enabled data frame:
-```python
-
-#create map1 with zoom set to Salt Lake (any city or place name can be used)
-map1 = gis.map('Salt Lake')
 
 #plot uofu main campus base distribution using class breaks and blue colors
 sdf_zip_uumain.spatial.plot(map_widget = map1,
