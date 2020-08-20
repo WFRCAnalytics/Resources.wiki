@@ -9,6 +9,15 @@
 
 Widgets for use in jupyter notebooks: https://ipywidgets.readthedocs.io/en/stable/.html
 
+```python
+#import ipywidgets
+```
+
+Adjust map widget height:
+```python
+from ipywidgets import *
+map1.layout=Layout(height='700px')
+```
 
 # Pandas
 
@@ -67,11 +76,7 @@ sdf_zip.spatial.plot(map_widget = map1,
                      alpha=0.7  # specify opacity
                      )
 ```
-Adjust map widget height:
-```python
-from ipywidgets import *
-map1.layout=Layout(height='700px')
-```
+
 
 Examples:
 * College enrollment comparison: https://github.com/WFRCAnalytics/College-Enrollment-2020/blob/master/Enrollment%20Data%202020.ipynb
