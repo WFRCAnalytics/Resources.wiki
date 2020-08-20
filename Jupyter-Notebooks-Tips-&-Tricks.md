@@ -7,7 +7,7 @@
 
 # Jupyter Widgets
 
-Widgets for use in jupyter notebooks: https://ipywidgets.readthedocs.io/en/stable/.html
+Widgets for use in jupyter notebooks: https://ipywidgets.readthedocs.io/
 
 ```python
 #import ipywidgets
