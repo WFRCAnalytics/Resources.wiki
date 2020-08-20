@@ -62,19 +62,19 @@ import os
 
 #create spatially-enabled data frame by using string variable (zip_shp) that includes full path and file name
 working_directory = os.getcwd()
-zip_shp = os.path.join(working_directory, r"ZIPCode\ZIPCode.shp")
-sdf_zip = pd.DataFrame.spatial.from_featureclass(zip_shp)
+shp = os.path.join(working_directory, r"ZIPCode\ZIPCode.shp")
+sdf = pd.DataFrame.spatial.from_featureclass(sdf)
 
 #plot zip shapefile using class breaks and blue colors for 'columnname' field
 #layer will be added to 'map1' above
-sdf_zip.spatial.plot(map_widget = map1,
-                     renderer_type='c', # specify the classes renderer using its notation 'c'
-                     method='esriClassifyNaturalBreaks',  # classification algorithm
-                     class_count=5,  # choose the number of classes            
-                     col='columnname',  # numeric column to classify
-                     cmap='Blues',  # color map to pick colors from for each class
-                     alpha=0.7  # specify opacity
-                     )
+sdf.spatial.plot(map_widget = map1,
+                 renderer_type='c', # specify the classes renderer using its notation 'c'
+                 method='esriClassifyNaturalBreaks',  # classification algorithm
+                 class_count=5,  # choose the number of classes            
+                 col='columnname',  # numeric column to classify
+                 cmap='Blues',  # color map to pick colors from for each class
+                 alpha=0.7  # specify opacity
+                 )
 ```
 
 
