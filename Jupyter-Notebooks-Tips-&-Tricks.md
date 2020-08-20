@@ -47,15 +47,15 @@ working_directory = os.getcwd()
 zip_shp = os.path.join(working_directory, r"ZIPCode\ZIPCode.shp")
 sdf_zip = pd.DataFrame.spatial.from_featureclass(zip_shp)
 
-#plot uofu main campus base distribution using class breaks and blue colors
-sdf_zip_uumain.spatial.plot(map_widget = map1,
-                            renderer_type='c', # specify the classes renderer using its notation 'c'
-                            method='esriClassifyNaturalBreaks',  # classification algorithm
-                            class_count=5,  # choose the number of classes            
-                            col='BD_Share',  # numeric column to classify
-                            cmap='Blues',  # color map to pick colors from for each class
-                            alpha=0.7  # specify opacity
-                            )
+#plot zip shapefile using class breaks and blue colors for 'columnname' field
+sdf_zip.spatial.plot(map_widget = map1,
+                     renderer_type='c', # specify the classes renderer using its notation 'c'
+                     method='esriClassifyNaturalBreaks',  # classification algorithm
+                     class_count=5,  # choose the number of classes            
+                     col='columnname',  # numeric column to classify
+                     cmap='Blues',  # color map to pick colors from for each class
+                     alpha=0.7  # specify opacity
+                     )
 #layer will be added to 'map1' above
 ```
 
