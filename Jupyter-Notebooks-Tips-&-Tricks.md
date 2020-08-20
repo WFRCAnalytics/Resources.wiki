@@ -2,8 +2,8 @@
 * [Pandas](#pandas)
   - [Data Frames](#data-frames)
   - [Spatially-Enabled Data Frames](#spatially-enabled-data-frames)
+* [iPyWidgets](#ipywidgets)
 * [Seaborn](#seaborn)
-
 
 # Pandas
 
@@ -67,10 +67,13 @@ Adjust map widget height:
 from ipywidgets import *
 map1.layout=Layout(height='700px')
 ```
-Additional widget layout settings: https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Styling.html
 
 Examples:
 * College enrollment comparison: https://github.com/WFRCAnalytics/College-Enrollment-2020/blob/master/Enrollment%20Data%202020.ipynb
+
+# iPyWidgets
+
+Widgets for use in jupyter notebooks: https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Styling.html
 
 
 # Seaborn
