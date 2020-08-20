@@ -71,9 +71,9 @@ map1.layout=Layout(height='700px')
 Examples:
 * College enrollment comparison: https://github.com/WFRCAnalytics/College-Enrollment-2020/blob/master/Enrollment%20Data%202020.ipynb
 
-# iPyWidgets
+# Jupyter Widgets
 
-Widgets for use in jupyter notebooks: https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Styling.html
+Widgets for use in jupyter notebooks: https://ipywidgets.readthedocs.io/en/stable/.html
 
 
 # Seaborn
