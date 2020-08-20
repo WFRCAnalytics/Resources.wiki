@@ -1,8 +1,8 @@
 # Table of Contents
+* [Jupyter Widgets](#jupyter-widgets)
 * [Pandas](#pandas)
   - [Data Frames](#data-frames)
   - [Spatially-Enabled Data Frames](#spatially-enabled-data-frames)
-* [Jupyter Widgets](#jupyter-widgets)
 * [Seaborn](#seaborn)
 
 # Jupyter Widgets
