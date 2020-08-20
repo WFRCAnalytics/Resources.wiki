@@ -63,7 +63,7 @@ import os
 #create spatially-enabled data frame by using string variable (zip_shp) that includes full path and file name
 working_directory = os.getcwd()
 shp = os.path.join(working_directory, r"ZIPCode\ZIPCode.shp")
-sdf = pd.DataFrame.spatial.from_featureclass(sdf)
+sdf = pd.DataFrame.spatial.from_featureclass(shp)
 
 #plot zip shapefile using class breaks and blue colors for 'columnname' field
 #layer will be added to 'map1' above
