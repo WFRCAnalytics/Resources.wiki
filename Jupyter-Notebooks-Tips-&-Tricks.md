@@ -28,6 +28,19 @@ ESRI guides:
 * https://developers.arcgis.com/python/guide/visualizing-data-with-the-spatially-enabled-dataframe/
 * https://developers.arcgis.com/python/guide/spatially-enabled-dataframe-advanced-topics/
 
+Show simple basemap:
+```python
+import pandas as pd
+import os
+
+#import arcgis libraries
+from arcgis.gis import *
+gis = GIS()
+
+map1 = gis.map('Salt Lake')
+
+map1
+```
 Connecting to a local shapefile:
 ```python
 import pandas as pd
