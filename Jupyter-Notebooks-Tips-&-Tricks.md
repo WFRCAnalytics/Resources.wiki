@@ -2,7 +2,7 @@
 * [Jupyter Widgets](#jupyter-widgets)
 * [Pandas](#pandas)
   - [Data Frames](#data-frames)
-  - [Spatially-Enabled Data Frames](#spatially-enabled-data-frames)
+  - [Spatially Enabled Data Frames](#spatially-enabled-data-frames)
 * [Seaborn](#seaborn)
 
 # Jupyter Widgets
@@ -40,7 +40,7 @@ import numpy as np
 df_BD_rows_IS_ZC.groupby(['Institution','Site','ZIP5']).agg({'BaseDistribution': [np.size, np.sum]})
 ```
 
-## Spatially-Enabled Data Frames
+## Spatially Enabled Data Frames
 Spatially-enabled data frames allow for manipulation of data within shapefiles and feature classes as if they were pandas data frames while still retaining geographic information. 
 
 ESRI guides:
