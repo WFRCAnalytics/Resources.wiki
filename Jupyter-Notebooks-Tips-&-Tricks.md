@@ -13,12 +13,6 @@ Widgets for use in jupyter notebooks: https://ipywidgets.readthedocs.io/
 from ipywidgets import *
 ```
 
-Adjust map widget height:
-```python
-from ipywidgets import Layout
-map1.layout=Layout(height='700px')
-```
-
 # Pandas
 
 ```python
@@ -79,6 +73,9 @@ sedf.spatial.plot(map_widget = map1,
                   cmap='Blues',  # color map to pick colors from for each class
                   alpha=0.7  # specify opacity
                   )
+
+#adjust the map widget height
+map2.layout.height='600px'
 
 #turn on legend
 map1.legend=True
