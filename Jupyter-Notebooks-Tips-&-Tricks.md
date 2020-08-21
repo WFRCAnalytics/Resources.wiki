@@ -77,7 +77,7 @@ sedf.spatial.plot(map_widget = map1,
 Adjust map height:
 ```python
 #adjust the map widget height
-map2.layout.height='600px'
+map1.layout.height='600px'
 ```
 Add legend to map:
 ```python
