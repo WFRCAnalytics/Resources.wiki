@@ -67,30 +67,30 @@ import os
 #create spatially-enabled data frame from shapefile
 working_directory = os.getcwd()
 shp = os.path.join(working_directory, r"ZIPCode\ZIPCode.shp")
-sdf = pd.DataFrame.spatial.from_featureclass(shp)
+sedf = pd.DataFrame.spatial.from_featureclass(shp)
 
 #plot sdf using class breaks and blue colors for 'columnname' field
 #layer will be added to 'map1' above
-sdf.spatial.plot(map_widget = map1,
-                 renderer_type='c', # specify the classes renderer using its notation 'c'
-                 method='esriClassifyNaturalBreaks',  # classification algorithm
-                 class_count=5,  # choose the number of classes            
-                 col='columnname',  # numeric column to classify
-                 cmap='Blues',  # color map to pick colors from for each class
-                 alpha=0.7  # specify opacity
-                 )
+sedf.spatial.plot(map_widget = map1,
+                  renderer_type='c', # specify the classes renderer using its notation 'c'
+                  method='esriClassifyNaturalBreaks',  # classification algorithm
+                  class_count=5,  # choose the number of classes            
+                  col='columnname',  # numeric column to classify
+                  cmap='Blues',  # color map to pick colors from for each class
+                  alpha=0.7  # specify opacity
+                  )
 ```
 
 Change projections of SDF:\
-SDFs must be in same spatial reference in order to perform spatial joins.
+SEDFs must be in same spatial reference in order to perform spatial joins.
 ```python
 #project data frame to WGS84 (4326)
-sdf.spatial.project(4326)
+sedf.spatial.project(4326)
 ```
 
 ```python
 #project data frame to NAD83 / UTM zone 12N (26912)
-sdf.spatial.project(26912)
+sedf.spatial.project(26912)
 ```
 
 
