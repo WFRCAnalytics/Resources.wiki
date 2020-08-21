@@ -121,26 +121,25 @@ arcade_expression = ("var public = $feature.Public;"
                     )
 
 uv = [{"value":"class1", "label":"Less than 500","symbol":{"type":"esriSFS","color":[130,165,217,168],
-                                    "outline":{"type":"esriSLS","color":[255,255,255,51],
-                                               "width":1.5,"style":"esriSLSSolid"},
-                                    "style":"esriSFSSolid"}},
+                                                           "outline":{"type":"esriSLS","color":[255,255,255,51],
+                                                                      "width":1.5,"style":"esriSLSSolid"},
+                                                           "style":"esriSFSSolid"}},
       {"value":"class2", "label":"500 to 1,000","symbol":{"type":"esriSFS","color":[140,125,164,168],
-                                    "outline":{"type":"esriSLS","color":[255,255,255,51],
-                                               "width":1.5,"style":"esriSLSSolid"},
-                                    "style":"esriSFSSolid"}},
+                                                          "outline":{"type":"esriSLS","color":[255,255,255,51],
+                                                                     "width":1.5,"style":"esriSLSSolid"},
+                                                          "style":"esriSFSSolid"}},
       {"value":"class3", "label":"1,000 to 2,000","symbol":{"type":"esriSFS","color":[149,85,111,168],
-                                                        "outline":{"type":"esriSLS","color":[255,255,255,51],
-                                                                   "width":1.5,"style":"esriSLSSolid"},
-                                                        "style":"esriSFSSolid"}},
+                                                                   "outline":{"type":"esriSLS","color":[255,255,255,51],
+                                                                              "width":1.5,"style":"esriSLSSolid"},
+                                                                   "style":"esriSFSSolid"}},
       {"value":"class4", "label":"2,000 to 3,500","symbol":{"type":"esriSFS","color":[159,44,57,168],
-                                                   "outline":{"type":"esriSLS","color":[255,255,255,51],
-                                                              "width":1.5,"style":"esriSLSSolid"},
-                                                   "style":"esriSFSSolid"}},
+                                                            "outline":{"type":"esriSLS","color":[255,255,255,51],
+                                                                       "width":1.5,"style":"esriSLSSolid"},
+                                                            "style":"esriSFSSolid"}},
       {"value":"class5", "label":"More than 3,000","symbol":{"type":"esriSFS","color":[168,4,4,168],
-                                                   "outline":{"type":"esriSLS","color":[255,255,255,51],
-                                                              "width":1.5,"style":"esriSLSSolid"},
-                                                   "style":"esriSFSSolid"}}]
-
+                                                             "outline":{"type":"esriSLS","color":[255,255,255,51],
+                                                                        "width":1.5,"style":"esriSLSSolid"},
+                                                             "style":"esriSFSSolid"}}]
 map1 = gis.map('Salt Lake')
 
 sdf_tract_college.spatial.plot(map_widget = map2,
