@@ -147,7 +147,6 @@ sdf_tract_college.spatial.plot(map_widget = map2,
                                renderer_type='u-a', #'u-a' stands for uniqe value with arcade expression
                                unique_values=uv,
                                arcade_expression=arcade_expression,
-                               name="test",
                                default_symbol="" #don't include an 'other' category
                                )
 
