@@ -25,6 +25,8 @@ map1.layout=Layout(height='700px')
 
 Show all columns in a table:
 ```python
+include pandas as pd
+
 pd.options.display.max_columns = None
 ```
 
