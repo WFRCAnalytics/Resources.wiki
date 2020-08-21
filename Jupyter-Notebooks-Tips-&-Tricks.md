@@ -84,8 +84,15 @@ sdf.spatial.plot(map_widget = map1,
 Change projections of SDF:\
 SDFs must be in same spatial reference in order to perform spatial joins.
 ```pyton
+#4326: WGS84
 sdf_zip.spatial.project(4326)
 ```
+
+```pyton
+#26912: NAD83 / UTM zone 12N
+sdf_zip.spatial.project(26912)
+```
+
 
 # Seaborn
 Seaborn library is supposed to be easier to use than base matplotlib and makes nicer looking (non-spatial) plots\
