@@ -74,35 +74,7 @@ sedf.spatial.plot(map_widget = map1,
                   alpha=0.7  # specify opacity
                   )
 ```
-Adjust map height:
-```python
-#adjust the map widget height
-map1.layout.height='600px'
-```
-Add legend to map:
-```python
-#turn on legend
-map1.legend=True
-```
 
-Add title to map:
-```python
-#add a markdown map title before map
-from IPython.display import display, Markdown
-display(Markdown('# Map Title'))
-```
-
-Change projections of SDF:\
-SEDFs must be in same spatial reference in order to perform spatial joins.
-```python
-#project data frame to WGS84 (4326)
-sedf.spatial.project(4326)
-```
-
-```python
-#project data frame to NAD83 / UTM zone 12N (26912)
-sedf.spatial.project(26912)
-```
 
 Display Custom Classes using Arcade Expression:
 ```python
@@ -142,16 +114,48 @@ uv = [{"value":"class1", "label":"Less than 250","symbol":{"type":"esriSFS","col
                                                              "style":"esriSFSSolid"}}]
 map1 = gis.map('Salt Lake')
 
-sdf_tract_college.spatial.plot(map_widget = map2,
-                               renderer_type='u-a', #'u-a' stands for uniqe value with arcade expression
-                               unique_values=uv,
-                               arcade_expression=arcade_expression,
-                               default_symbol="" #don't include an 'other' category
-                               )
+sedf_tract_college.spatial.plot(map_widget = map2,
+                                renderer_type='u-a', #'u-a' stands for uniqe value with arcade expression
+                                unique_values=uv,
+                                arcade_expression=arcade_expression,
+                                default_symbol="" #don't include an 'other' category
+                                )
 
 map1
 ```
+Adjust map height:
+```python
+#adjust the map widget height
+map1.layout.height='600px'
+```
+Add legend to map:
+```python
+#turn on legend
+map1.legend=True
+```
+Add title to map:
+```python
+#add a markdown map title before map
+from IPython.display import display, Markdown
+display(Markdown('# Map Title'))
+```
 
+Change projections of SDF:\
+SEDFs must be in same spatial reference in order to perform spatial joins.
+```python
+#project data frame to WGS84 (4326)
+sedf.spatial.project(4326)
+```
+
+```python
+#project data frame to NAD83 / UTM zone 12N (26912)
+sedf.spatial.project(26912)
+```
+
+Change data frame table into spatially enabled data frame using x,y columns with WGS84 (4326) coordinates
+```python
+sdf_points = pd.DataFrame.spatial.from_xy(sdf_tract_centroid,'x_lon','y_lat',4326) 
+```
 
 # Seaborn
 Seaborn library is supposed to be easier to use than base matplotlib and makes nicer looking (non-spatial) plots\
