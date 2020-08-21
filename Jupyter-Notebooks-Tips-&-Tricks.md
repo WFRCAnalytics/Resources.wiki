@@ -81,7 +81,7 @@ sdf.spatial.plot(map_widget = map1,
                  )
 ```
 
-Change projections of SDF:
+Change projections of SDF:\
 SDFs must be in same spatial reference in order to perform spatial joins.
 ```pyton
 sdf_zip.spatial.project(4326)
