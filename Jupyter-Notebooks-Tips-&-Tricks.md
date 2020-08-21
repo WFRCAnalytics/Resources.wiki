@@ -84,12 +84,12 @@ sdf.spatial.plot(map_widget = map1,
 Change projections of SDF:\
 SDFs must be in same spatial reference in order to perform spatial joins.
 ```python
-#4326: WGS84
+#project data frame to WGS84 (4326)
 sdf.spatial.project(4326)
 ```
 
 ```python
-#26912: NAD83 / UTM zone 12N
+#project data frame to NAD83 / UTM zone 12N (26912)
 sdf.spatial.project(26912)
 ```
 
