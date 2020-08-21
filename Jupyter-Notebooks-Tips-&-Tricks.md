@@ -22,7 +22,7 @@ map1.layout=Layout(height='700px')
 # Pandas
 
 ```python
-include pandas as pd
+import pandas as pd
 ```
 
 ## Data Frames
@@ -34,7 +34,7 @@ pd.options.display.max_columns = None
 
 Aggregating based on select columns:
 ```python
-include numpy as np
+import numpy as np
 
 #group by Institution, Site, and ZIP5 and aggregate BaseDistribution to number of records (np.size) and sum (np.sum)
 df_BD_rows_IS_ZC.groupby(['Institution','Site','ZIP5']).agg({'BaseDistribution': [np.size, np.sum]})
