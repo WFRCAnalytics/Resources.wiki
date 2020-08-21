@@ -73,10 +73,14 @@ sedf.spatial.plot(map_widget = map1,
                   cmap='Blues',  # color map to pick colors from for each class
                   alpha=0.7  # specify opacity
                   )
-
+```
+Adjust map height:
+```python
 #adjust the map widget height
 map2.layout.height='600px'
-
+```
+Add legend to map:
+```python
 #turn on legend
 map1.legend=True
 ```
