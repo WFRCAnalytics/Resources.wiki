@@ -21,12 +21,14 @@ map1.layout=Layout(height='700px')
 
 # Pandas
 
+```python
+include pandas as pd
+```
+
 ## Data Frames
 
 Show all columns in a table:
 ```python
-include pandas as pd
-
 pd.options.display.max_columns = None
 ```
 
