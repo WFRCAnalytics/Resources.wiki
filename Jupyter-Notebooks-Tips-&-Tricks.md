@@ -32,6 +32,9 @@ import numpy as np
 
 #group by Institution, Site, and ZIP5 and aggregate BaseDistribution to number of records (np.size) and sum (np.sum)
 df_BD_rows_IS_ZC.groupby(['Institution','Site','ZIP5']).agg({'BaseDistribution': [np.size, np.sum]})
+
+#use as_index=False to remove indexing by group by fields and have them as columns in the data frame
+df_BD_rows_IS_ZC.groupby(['Institution','Site','ZIP5'], as_index=False).agg({'BaseDistribution': [np.size, np.sum]})
 ```
 
 ## Spatially Enabled Data Frames
