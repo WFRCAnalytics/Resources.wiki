@@ -41,7 +41,7 @@ df_BD_rows_IS_ZC.groupby(['Institution','Site','ZIP5']).agg({'BaseDistribution':
 ```
 
 ## Spatially Enabled Data Frames
-Spatially-enabled data frames allow for manipulation of data within shapefiles and feature classes as if they were pandas data frames while still retaining geographic information. 
+Spatially enabled data frames allow for manipulation of data within shapefiles and feature classes as if they were pandas data frames while still retaining geographic information. 
 
 ESRI guides:
 * https://developers.arcgis.com/python/guide/introduction-to-the-spatially-enabled-dataframe/
