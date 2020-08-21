@@ -50,8 +50,6 @@ ESRI guides:
 
 Show simple basemap centered on Salt Lake Valley:
 ```python
-import pandas as pd
-
 #import arcgis libraries
 from arcgis.gis import *
 gis = GIS()
