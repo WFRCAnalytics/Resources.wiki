@@ -15,7 +15,7 @@ from ipywidgets import *
 
 Adjust map widget height:
 ```python
-from ipywidgets import *
+from ipywidgets import Layout
 map1.layout=Layout(height='700px')
 ```
 
