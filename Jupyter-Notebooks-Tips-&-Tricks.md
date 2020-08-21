@@ -104,6 +104,56 @@ sedf.spatial.project(4326)
 sedf.spatial.project(26912)
 ```
 
+Display Custom Classes using Arcade Expression:
+```python
+arcade_expression = ("var public = $feature.Public;"
+                     "if (public<250) {"
+                     "  return 'class1';"
+                     "} else if (public<1000) {"
+                     "  return 'class2';"
+                     "} else if (public<2000) {"
+                     "  return 'class3';"
+                     "} else if (public<3000) {"
+                     "  return 'class4';"
+                     "} else {"
+                     "  return 'class5';"
+                     "}"
+                    )
+
+uv = [{"value":"class1", "label":"Less than 500","symbol":{"type":"esriSFS","color":[130,165,217,168],
+                                    "outline":{"type":"esriSLS","color":[255,255,255,51],
+                                               "width":1.5,"style":"esriSLSSolid"},
+                                    "style":"esriSFSSolid"}},
+      {"value":"class2", "label":"500 to 1,000","symbol":{"type":"esriSFS","color":[140,125,164,168],
+                                    "outline":{"type":"esriSLS","color":[255,255,255,51],
+                                               "width":1.5,"style":"esriSLSSolid"},
+                                    "style":"esriSFSSolid"}},
+      {"value":"class3", "label":"1,000 to 2,000","symbol":{"type":"esriSFS","color":[149,85,111,168],
+                                                        "outline":{"type":"esriSLS","color":[255,255,255,51],
+                                                                   "width":1.5,"style":"esriSLSSolid"},
+                                                        "style":"esriSFSSolid"}},
+      {"value":"class4", "label":"2,000 to 3,500","symbol":{"type":"esriSFS","color":[159,44,57,168],
+                                                   "outline":{"type":"esriSLS","color":[255,255,255,51],
+                                                              "width":1.5,"style":"esriSLSSolid"},
+                                                   "style":"esriSFSSolid"}},
+      {"value":"class5", "label":"More than 3,000","symbol":{"type":"esriSFS","color":[168,4,4,168],
+                                                   "outline":{"type":"esriSLS","color":[255,255,255,51],
+                                                              "width":1.5,"style":"esriSLSSolid"},
+                                                   "style":"esriSFSSolid"}}]
+
+map1 = gis.map('Salt Lake')
+
+sdf_tract_college.spatial.plot(map_widget = map2,
+                               renderer_type='u-a', #'u-a' stands for uniqe value with arcade expression
+                               unique_values=uv,
+                               arcade_expression=arcade_expression,
+                               name="test",
+                               default_symbol="" #don't include an 'other' category
+                               )
+
+map1
+```
+
 
 # Seaborn
 Seaborn library is supposed to be easier to use than base matplotlib and makes nicer looking (non-spatial) plots\
