@@ -152,9 +152,9 @@ sedf.spatial.project(4326)
 sedf.spatial.project(26912)
 ```
 
-Change data frame table into spatially enabled data frame using x,y columns with WGS84 (4326) coordinates
+Change data frame table into spatially enabled data frame using x,y columns, default projection code is 4326 (WGS84)
 ```python
-sdf_points = pd.DataFrame.spatial.from_xy(sdf_tract_centroid,'x_lon','y_lat',4326) 
+sedf = pd.DataFrame.spatial.from_xy(sdf,x_column,y_column,projection_code) 
 ```
 
 # Seaborn
