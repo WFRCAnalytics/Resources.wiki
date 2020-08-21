@@ -120,11 +120,11 @@ arcade_expression = ("var public = $feature.Public;"
                      "}"
                     )
 
-uv = [{"value":"class1", "label":"Less than 500","symbol":{"type":"esriSFS","color":[130,165,217,168],
+uv = [{"value":"class1", "label":"Less than 250","symbol":{"type":"esriSFS","color":[130,165,217,168],
                                                            "outline":{"type":"esriSLS","color":[255,255,255,51],
                                                                       "width":1.5,"style":"esriSLSSolid"},
                                                            "style":"esriSFSSolid"}},
-      {"value":"class2", "label":"500 to 1,000","symbol":{"type":"esriSFS","color":[140,125,164,168],
+      {"value":"class2", "label":"250 to 1,000","symbol":{"type":"esriSFS","color":[140,125,164,168],
                                                           "outline":{"type":"esriSLS","color":[255,255,255,51],
                                                                      "width":1.5,"style":"esriSLSSolid"},
                                                           "style":"esriSFSSolid"}},
@@ -132,7 +132,7 @@ uv = [{"value":"class1", "label":"Less than 500","symbol":{"type":"esriSFS","col
                                                                    "outline":{"type":"esriSLS","color":[255,255,255,51],
                                                                               "width":1.5,"style":"esriSLSSolid"},
                                                                    "style":"esriSFSSolid"}},
-      {"value":"class4", "label":"2,000 to 3,500","symbol":{"type":"esriSFS","color":[159,44,57,168],
+      {"value":"class4", "label":"2,000 to 3,000","symbol":{"type":"esriSFS","color":[159,44,57,168],
                                                             "outline":{"type":"esriSLS","color":[255,255,255,51],
                                                                        "width":1.5,"style":"esriSLSSolid"},
                                                             "style":"esriSFSSolid"}},
