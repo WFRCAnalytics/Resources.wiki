@@ -51,10 +51,6 @@ gis = GIS()
 #create map1 that centers on Salt Lake (can replace 'Salt Lake' with any place name or leave blank for entire world)
 map1 = gis.map('Salt Lake')
 
-#add a markdown map title before map
-from IPython.display import display, Markdown
-display(Markdown('<h1>Map Title</h1>'))
-
 #show map1
 map1
 ```
@@ -83,6 +79,13 @@ map2.layout.height='600px'
 
 #turn on legend
 map1.legend=True
+```
+
+Add title to map:
+```python
+#add a markdown map title before map
+from IPython.display import display, Markdown
+display(Markdown('# Map Title'))
 ```
 
 Change projections of SDF:\
