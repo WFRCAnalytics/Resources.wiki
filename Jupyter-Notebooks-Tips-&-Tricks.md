@@ -81,9 +81,11 @@ sdf.spatial.plot(map_widget = map1,
                  )
 ```
 
-
-Examples:
-* College enrollment comparison: https://github.com/WFRCAnalytics/College-Enrollment-2020/blob/master/Enrollment%20Data%202020.ipynb
+Change projections of SDF:
+SDFs must be in same spatial reference in order to perform spatial joins.
+```pyton
+sdf_zip.spatial.project(4326)
+```
 
 # Seaborn
 Seaborn library is supposed to be easier to use than base matplotlib and makes nicer looking (non-spatial) plots\
