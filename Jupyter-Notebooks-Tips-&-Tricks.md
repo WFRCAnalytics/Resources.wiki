@@ -85,12 +85,12 @@ Change projections of SDF:\
 SDFs must be in same spatial reference in order to perform spatial joins.
 ```python
 #4326: WGS84
-sdf_zip.spatial.project(4326)
+sdf.spatial.project(4326)
 ```
 
 ```python
 #26912: NAD83 / UTM zone 12N
-sdf_zip.spatial.project(26912)
+sdf.spatial.project(26912)
 ```
 
 
