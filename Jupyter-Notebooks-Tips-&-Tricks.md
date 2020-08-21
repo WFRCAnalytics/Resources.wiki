@@ -79,6 +79,9 @@ sedf.spatial.plot(map_widget = map1,
                   cmap='Blues',  # color map to pick colors from for each class
                   alpha=0.7  # specify opacity
                   )
+
+#turn on legend
+map1.legend=True
 ```
 
 Change projections of SDF:\
