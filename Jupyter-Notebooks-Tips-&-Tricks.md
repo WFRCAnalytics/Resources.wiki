@@ -10,7 +10,7 @@
 Widgets for use in jupyter notebooks: https://ipywidgets.readthedocs.io/
 
 ```python
-import ipywidgets
+from ipywidgets import *
 ```
 
 Adjust map widget height:
