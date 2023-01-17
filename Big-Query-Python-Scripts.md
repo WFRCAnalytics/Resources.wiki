@@ -1,5 +1,7 @@
 # Connecting to Big Data
 
+A google doc explains how to connect to BigQuery: [Access BigQuery Streetlight through Local Jupyter Notebook](https://docs.google.com/document/d/1uIXOkpVPznviJYuc52yNLvQ0j_mduPGxxZLbLNS3oNQ/edit#heading=h.1f8jgo6atpjm)
+
 ```python
 
 #google cloud big query libaries
