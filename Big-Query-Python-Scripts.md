@@ -1,8 +1,5 @@
 # Connecting to Big Data
 
-
-## StreetLight Data
-
 ```python
 
 #google cloud big query libaries
@@ -17,6 +14,12 @@ credentials = service_account.Credentials.from_service_account_file(
 
 client = bigquery.Client(credentials=credentials, project=credentials.project_id,)
 
+```
+
+
+## StreetLight Data
+
+```python
 
 #ease of use
 daytype0 = '0: All Days (Mo-Su)'
