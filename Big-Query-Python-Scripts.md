@@ -3,6 +3,8 @@
 
 ## StreetLight Data
 
+```python
+
 #google cloud big query libaries
 from google.cloud import bigquery
 from google.oauth2 import service_account
@@ -81,13 +83,7 @@ for dit in dImportTables:
     dfQuery = client.query(sql).to_dataframe()
 
 
-
+```
 
 
 # Basic SQL Commands
-
-Widgets for use in jupyter notebooks: https://ipywidgets.readthedocs.io/
-
-```python
-from ipywidgets import *
-```
