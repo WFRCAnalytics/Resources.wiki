@@ -2,6 +2,11 @@
 
 A google doc explains how to connect to BigQuery: [Access BigQuery Streetlight through Local Jupyter Notebook](https://docs.google.com/document/d/1uIXOkpVPznviJYuc52yNLvQ0j_mduPGxxZLbLNS3oNQ/edit#heading=h.1f8jgo6atpjm)
 
+
+
+## StreetLight Data Example
+
+
 ```python
 
 #google cloud big query libaries
@@ -15,13 +20,6 @@ credentials = service_account.Credentials.from_service_account_file(
 )
 
 client = bigquery.Client(credentials=credentials, project=credentials.project_id,)
-
-```
-
-
-## StreetLight Data
-
-```python
 
 #ease of use
 daytype0 = '0: All Days (Mo-Su)'
