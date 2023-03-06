@@ -115,7 +115,7 @@ uv = [{"value":"class1", "label":"Less than 250","symbol":{"type":"esriSFS","col
                                                              "outline":{"type":"esriSLS","color":[255,255,255,51],
                                                                         "width":1.5,"style":"esriSLSSolid"},
                                                              "style":"esriSFSSolid"}}]
-map1 = gis.map('Salt Lake')
+map2 = gis.map('Salt Lake')
 
 sedf_tract_college.spatial.plot(map_widget = map2,
                                 renderer_type='u-a', #'u-a' stands for uniqe value with arcade expression
@@ -124,7 +124,7 @@ sedf_tract_college.spatial.plot(map_widget = map2,
                                 default_symbol="" #don't include an 'other' category
                                 )
 
-map1
+map2
 ```
 Adjust map height:
 ```python
