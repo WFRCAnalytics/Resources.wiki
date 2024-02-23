@@ -50,4 +50,10 @@ Apply this style if width is at least 35rem:
   }
 }
 ```
-It's important to
+
+# Tailwind
+Tailwind is defacto standard for css formating. ESRI's Calcite is starting to integrate tailwind. New bike map will use tailwind and calcite.
+
+# Panels
+Size of panels should be static or at least have a minimum width. On mobile, go full screen. ESRI goes full screen by default. In small screens, use `width: 100%;`
+
