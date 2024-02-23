@@ -4,9 +4,8 @@ Window: innerWidth Property
 
 https://developer.mozilla.org/en-US/docs/Web/API/Window/innerWidth
 
-`window.innerWidth` returns number in pixels of how wide the window is. When application loads, you can 
+`window.innerWidth` returns number in pixels of how wide the window is. When application loads, you can set an `if` statement to collapse the expand widgets:
 
-Sample:
 ```
 if (window.innerWidth < 500) {
   expand.close = true;
@@ -24,3 +23,4 @@ xl | 1280px | @media (min-width: 1280px) { ... }
 
 https://blog.logrocket.com/tailwind-css-dynamic-breakpoints-container-queries/
 
+Grid and Flex... Grid is more like table for more complex layouts that support the idea of rows and columns at the same time. Flex is just a single axis as a type, but can be nested. Usually default to flex.
