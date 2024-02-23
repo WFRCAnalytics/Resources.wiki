@@ -9,7 +9,6 @@ If you find your network has no distance field...
 When you get the `F(168): String variable required` error. It can mean that the variable you're trying to assign to is not part of the `li.1` network. So it needs and `lw.` prefix.
 
 ```
-
     ;NETWORK 1 IS MOST UP-TO-DATE
     FILEI NETI[1] = 'MasterNet_v901_2024-02-22.net'
 
