@@ -1,3 +1,5 @@
+_from discussion with Scott Davis_
+
 # Development Multiple Screen Widths
 
 Window: innerWidth Property
@@ -59,3 +61,30 @@ Size of panels should be static or at least have a `min-width`.
 
 On mobile, go full screen. ESRI expand widget goes full screen by default. On small screens, use `width: 100%;`
 
+
+# Thought process when building app
+Start with full width `width:100%;` on html body, since not scrollable.
+Header height and viewDiv height... 
+
+Height of header is `45px;` `viewDiv` could be
+```
+position: absolute;
+top 45px;
+left: 0;
+right: 0;
+bottom: 0;
+```
+
+Other way to do that is use flex
+
+body:
+```
+display: flex;
+flex-direction: column;
+```
+
+viewDiv:
+```
+flex: 1;
+```
+`flex 1;` takes up all remaining space in the parent
