@@ -24,3 +24,8 @@ xl | 1280px | @media (min-width: 1280px) { ... }
 https://blog.logrocket.com/tailwind-css-dynamic-breakpoints-container-queries/
 
 Grid and Flex... Grid is more like table for more complex layouts that support the idea of rows and columns at the same time. Flex is just a single axis as a type, but can be nested. Usually default to flex.
+
+
+#Content in header...#
+
+How do we fit everything in header for smaller screen? For smaller screen, you have to choose what you want to show or stack. You can switch to `flex-direction:column`. So instead of flowing left to right and goes top to bottom.
