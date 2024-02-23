@@ -8,7 +8,11 @@ If you find your network has no distance field...
 
 When you get the `F(168): String variable required` error. It can mean that the variable you're trying to assign to is not part of the `li.1` network. So it needs and `lw.` prefix.
 
+**Error:**
+
 ```
+RUN PGM=NETWORK MSG='Copy SEGID field from One Master Network to Another'
+
     ;NETWORK 1 IS MOST UP-TO-DATE
     FILEI NETI[1] = 'MasterNet_v901_2024-02-22.net'
 
@@ -36,7 +40,11 @@ F(168): String variable required
 
 The `lw.` needs to be added before the variable name:
 
+**Working Code:**
+
 ```
+RUN PGM=NETWORK MSG='Copy SEGID field from One Master Network to Another'
+
     ;NETWORK 1 IS MOST UP-TO-DATE
     FILEI NETI[1] = 'MasterNet_v901_2024-02-22.net'
 
@@ -58,5 +66,8 @@ The `lw.` needs to be added before the variable name:
         GIS23_42    = li.1.GIS23_42
         GIS23_50    = li.1.GIS23_50
         lw.SEGID_v9 = li.2.SEGID
-        **
+ 
+    ENDPHASE
+
+ENDRUN
 ```
