@@ -34,3 +34,19 @@ You may switch out logo when smaller screens.
 Use a media query to apply new styling of header. Image would have to be done differently, using javascript.
 
 ## Media Queries
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries
+
+When designing for Media query might be more appropriate technology to use. You can do media queries on all sorts. One use most is width:
+
+Apply this style if width is at least 35rem:
+
+```
+/* Minimum width */
+@media (min-width: 35rem) {
+  div {
+    background: yellow;
+  }
+}
+```
+It's important to
