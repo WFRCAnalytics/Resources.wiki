@@ -23,6 +23,8 @@ RUN PGM=NETWORK MSG='Copy SEGID field from One Master Network to Another'
 
     PHASE=LINKMERGE
 
+    FILEO NETO = 'MasterNet_v901 - 2024-02-23.net'
+
         ;FROM NETWORK 1
         DISTANCE   = li.1.DISTANCE
         ...
@@ -54,6 +56,8 @@ RUN PGM=NETWORK MSG='Copy SEGID field from One Master Network to Another'
     MERGE RECORD=F
 
     PHASE=LINKMERGE
+
+    FILEO NETO = 'MasterNet_v901 - 2024-02-23.net'
 
         ;FROM NETWORK 1
         DISTANCE    = li.1.DISTANCE
