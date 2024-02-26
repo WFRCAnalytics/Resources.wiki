@@ -81,6 +81,7 @@ body:
 ```
 display: flex;
 flex-direction: column;
+margin: 0;
 ```
 
 viewDiv:
