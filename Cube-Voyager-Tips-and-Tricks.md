@@ -1,4 +1,4 @@
-# Model Crashes or Hang-ups Issues
+# Model Crashes or Hang-up Issues
 
 ## Getting Stuck in `07_HBW_dest_choice.s`
 
