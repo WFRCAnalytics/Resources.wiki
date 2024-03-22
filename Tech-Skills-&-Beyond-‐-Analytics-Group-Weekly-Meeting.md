@@ -7,15 +7,15 @@ We will broaden our expertise in the technology and skills necessary to more eff
 - **Training (20-30 minutes)** - pre-assigned to individual attendee
 
 ## Passion/Pain Points
-- Josh: ESRI Dev Summit (Ask a developer)
+- Josh: [ESRI Dev Summit (Ask a developer)](https://docs.google.com/document/d/1b8BUKUjWpSoeD87J0cGkgFjTutNPI55bQP7DjmIU8ko/edit)
 - Josh: Call for new TSB logo ideas
 - Sarah: AGOL Clean-up update
 - Bill: GitHub activity for relative efforts on projects
 - Bill: Beware the rename-file commits!
-- Bill: Cube Voyager Tips and Tricks Wiki!!
+- Bill: [Cube Voyager Tips and Tricks Wiki!!](https://github.com/WFRCAnalytics/Resources/wiki/Cube-Voyager-Tips-and-Tricks)
 - Bill: geopandas shapefile read `include_fields`
 - Sarah: [https://cartography-playground.gitlab.io/playgrounds/cartographic-generalization/](https://cartography-playground.gitlab.io/playgrounds/cartographic-generalization/)
-- Sarah: What’s new in Arcgis Pro 3.2
+- Sarah: [What’s new in Arcgis Pro 3.2](https://pro.arcgis.com/en/pro-app/latest/get-started/whats-new-in-arcgis-pro.htm)
 - Bill: Multiple Returns!
 - Chris: Package versions and require!
 
