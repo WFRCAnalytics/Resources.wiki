@@ -98,7 +98,7 @@ Pending confirmation by native speakers, here are the official meeting names in 
 - Guarani: Tembiporu pyahu Katupyrykuéra ha hetave mba’e
 - Hawaiian: ʻenehana akamai a oi aku
 - Japanese: 技術力など
-- Korean: 기술 능력 하고 그 너머로
+- Korean: 기술적 능력과 그 너머
 - Maori: Hangarau Pukenga me etahi atu
 - Portuguese: Tecnologia Habilidades e mais além
 - Spanish: Tecnología Habilidades y más allá
