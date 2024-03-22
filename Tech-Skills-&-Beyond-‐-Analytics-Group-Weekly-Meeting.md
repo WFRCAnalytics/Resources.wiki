@@ -17,6 +17,7 @@ We will broaden our expertise in the technology and skills necessary to more eff
 - Sarah: [https://cartography-playground.gitlab.io/playgrounds/cartographic-generalization/](https://cartography-playground.gitlab.io/playgrounds/cartographic-generalization/)
 - Sarah: What’s new in Arcgis Pro 3.2
 - Bill: Multiple Returns!
+- Chris: Package versions and require!
 
 ## Training Topics
 
