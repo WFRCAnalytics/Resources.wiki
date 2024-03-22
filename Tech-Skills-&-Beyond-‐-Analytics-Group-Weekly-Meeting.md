@@ -26,7 +26,7 @@ Accordion-style scheduling will expand or contract timing and duration of topic 
 | Topic                                           | Presenter   | Date/Condition       |
 |-------------------------------------------------|-------------|----------------------|
 | ESRI Dev Summit Follow-up                       | Josh        | Mar 26, 2024         |
-| ChatGPT v4 vs v3.5 video                        | Bill        |  |
+| ChatGPT v4 vs v3.5 [video](https://www.youtube.com/watch?v=KzSpKf4l6k4)                        | Bill        |  |
 | Arcpy to Geopandas Review                       | Chris & Chad| after CW review      |
 | ArcGIS Easter Eggs                              | Sarah       |                      |
 | All about the base-ics of Volume and Congestion Forecasting | Bill |                |
