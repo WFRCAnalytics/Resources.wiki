@@ -4,7 +4,7 @@ We will broaden our expertise in the technology and skills necessary to more eff
 # Meeting Format
 - **Passion Points (5-10 minutes)** - open forum for quick informal discussion of any exciting new knowledge nuggets from the past week
 - **Topic Brainstorming and Prioritization (5 minutes)**
-- **Training (20-30 minutes)** - pre-assigned to individual attendee
+- **Discussion (20-30 minutes)** - pre-assigned to individual attendee
 
 ## Passion/Pain Points
 - Josh: [ESRI Dev Summit (Ask a developer)](https://docs.google.com/document/d/1b8BUKUjWpSoeD87J0cGkgFjTutNPI55bQP7DjmIU8ko/edit)
