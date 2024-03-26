@@ -7,12 +7,6 @@ We will broaden our expertise in the technology and skills necessary to more eff
 - **Discussion (20-30 minutes)** - pre-assigned to individual attendee
 
 ## Passion/Pain Points
-- Josh: Call for new TSB logo ideas
-- Sarah: AGOL Clean-up update
-- Bill: Beware the rename-file commits!
-- Bill: [Cube Voyager Tips and Tricks Wiki!!](https://github.com/WFRCAnalytics/Resources/wiki/Cube-Voyager-Tips-and-Tricks)
-- Bill: geopandas shapefile read `include_fields`
-- Sarah: [https://cartography-playground.gitlab.io/playgrounds/cartographic-generalization/](https://cartography-playground.gitlab.io/playgrounds/cartographic-generalization/)
 - Sarah: [What’s new in Arcgis Pro 3.2](https://pro.arcgis.com/en/pro-app/latest/get-started/whats-new-in-arcgis-pro.htm)
 - Bill: Multiple Returns!
 ![image](https://github.com/WFRCAnalytics/Resources/assets/69366745/94554574-d735-4e60-bf37-de1983e348cf)
@@ -157,6 +151,12 @@ Pending confirmation by native speakers, here are the official meeting names in 
 - Bill: Live Server in vsCode
 - Bert: SLUG Presentation
 - Josh: [ESRI Dev Summit (Ask a developer)](https://docs.google.com/document/d/1b8BUKUjWpSoeD87J0cGkgFjTutNPI55bQP7DjmIU8ko/edit)
+- Josh: Call for new TSB logo ideas
+- Sarah: AGOL Clean-up update
+- Bill: Beware the rename-file commits!
+- Bill: [Cube Voyager Tips and Tricks Wiki!!](https://github.com/WFRCAnalytics/Resources/wiki/Cube-Voyager-Tips-and-Tricks)
+- Bill: geopandas shapefile read `include_fields`
+- Sarah: [https://cartography-playground.gitlab.io/playgrounds/cartographic-generalization/](https://cartography-playground.gitlab.io/playgrounds/cartographic-generalization/)
 
 ## Training Topics Archive
 | Topic                                                | Presenter     | Date              |
