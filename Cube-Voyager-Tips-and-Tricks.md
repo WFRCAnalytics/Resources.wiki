@@ -6,6 +6,8 @@
 
 **Fix:** There can be an issue with using too many cluster where a model user may over-estimate the number of cores available for Cluster. The values in Window's _Resource Manager_ may show you more CPU threads than are actually available. Additionally, even if you list the number of cores available to be less than actual cores, it may still cause issues. Bentley recommends running the model with 16 clusters max. The model should still work well with fewer clusters.
 
+**Additional Fix:** This error could occur also due to many models being run at once. Try to run only a few models at the same time. Or, reduce cluster cores even further.
+
 Here are where clusters are defined in the `1_ControlCenter.block` file:
 
 ```
@@ -23,7 +25,6 @@ Here are where clusters are defined in the `1_ControlCenter.block` file:
             DISTRIBUTE MULTISTEP=F INTRASTEP=F                                  ;turn off global parameters for Cluster
         endif
 ```
-
 
 # Errors
 
