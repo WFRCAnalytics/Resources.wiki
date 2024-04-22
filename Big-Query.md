@@ -1,4 +1,4 @@
-# Connecting to Big Data
+# Connecting in Python/Jupyter
 
 A google doc explains how to connect to BigQuery: [Access BigQuery Streetlight through Local Jupyter Notebook](https://docs.google.com/document/d/1uIXOkpVPznviJYuc52yNLvQ0j_mduPGxxZLbLNS3oNQ/edit#heading=h.1f8jgo6atpjm)
 
@@ -89,4 +89,27 @@ for dit in dImportTables:
 ```
 
 
-# Basic SQL Commands
+# Connecting via ODBC to MS Access (use similar method to connect to other DBS)
+
+- Download and install driver: https://cloud.google.com/bigquery/docs/reference/odbc-jdbc-drivers
+- Configure ODBC Connection
+  - Open ODBC Data Sources Administrator (64-bit or 32-bit)
+  - Click `System DSN` tab
+  - Select `Google BigQuery`
+  - Select `Configure`
+  - Have BigQuery key email and file (as explained in *Connecting in Python/Jupyter*, above)
+  - In `email` field, add email address associated with from key
+  - In `Key File Path` enter json filename with key
+  - In `Catalog (Project)` select Google Cloud project (dropdown should auto-populate based on key)
+  - In `Dataset` select name of dataset (dropdown should auto-populate based on key)
+  - Click `Test` and `OK` if works
+- In MS Access:
+  - Click `External Data` tab
+  - Click `New Data Source` dropdown, `From Other Sources` Menu, and `ODBC Database`
+  - Click `Link to the data source by creating a linked table`
+  - In `Select Data Source` window, click 'Machine Data Source` tab
+  - Select `Google BigQuery`, and click `OK`
+  - Select the table name you wish to connect to, and click `OK`
+  - Select the unique id field (see https://unifiedplan.org/2023-utah-household-travel-survey/core-dataset-guide/#using-the-data), and click `OK`
+
+
