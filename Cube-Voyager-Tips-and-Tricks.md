@@ -30,7 +30,7 @@ Here are where clusters are defined in the `1_ControlCenter.block` file:
 
 ## F(168): String variable required
 
-When you get the `F(168): String variable required` error, it can mean that the variable you're trying to assign to is not part of the `li.1` network. So it needs an `lw.` prefix.
+If you get the `F(168): String variable required` error, it can mean that the variable you're trying to assign to is not part of the `li.1` network. So it needs an `lw.` prefix.
 
 **Error:**
 
