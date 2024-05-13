@@ -6,7 +6,8 @@
 
 **Issue:** Getting arcpy error in the `6_UpdateWalkBuffer.s` script at line 258 `createBusStops()`:
 
-```Execute Error('ERROR 999999: Error executing function.\nFailed to execute (AddField).\n',)
+```
+Execute Error('ERROR 999999: Error executing function.\nFailed to execute (AddField).\n',)
 
 ArcyPy ERRORS:
 Executing: AddField in_memory\Node_View TranStop SHORT 1 # # # NULLABLE NON_REQUIRED #
