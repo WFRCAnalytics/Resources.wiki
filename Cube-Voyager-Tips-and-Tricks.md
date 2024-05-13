@@ -1,5 +1,23 @@
 # Model Crashes or Hang-up Issues
 
+## Crashing in `6_UpdateWalkBuffer.s`
+
+**Model Version:** v9.0.1
+
+**Issue:** Getting arcpy error in the `6_UpdateWalkBuffer.s script at line 258 `createBusStops()`: `Execute Error('ERROR 999999: Error executing function.\nFailed to execute (AddField).\n',)
+
+```
+ArcyPy ERRORS:
+Executing: AddField in_memory\Node_View TranStop SHORT 1 # # # NULLABLE NON_REQUIRED #
+Start Time: Wed may  8 12:39:37 2024
+Adding TranStop to in_memory\Node_view...
+ERROR 999999: Error executing function.
+Failed to execute (AddField).
+Failed at Wed May  8 12:39:37 2024 (Elapsed Time: 0.01 seconds)
+```
+
+**Fix:** Unknown
+
 ## Getting Stuck in `07_HBW_dest_choice.s`
 
 **Issue:** The model gets stuck in Mode Choice `07_HBW_dest_choice.s` script for hours and hours. 
