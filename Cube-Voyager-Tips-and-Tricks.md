@@ -46,6 +46,27 @@ Here are where clusters are defined in the `1_ControlCenter.block` file:
         endif
 ```
 
+## BSEARCH Function
+
+Using BSEARCH can be tricky, so here are some tips:
+ 
+ - It only works in a Matrix program.
+ - It looks for an *exact* match. 
+ - Be careful when dealing with strings. Pay attention to leading/trailing spaces!
+ - Be careful with the number of records. If one file has more records than the other, it may not return a value outside the number of records allotted.
+ - The way you sort the input files may have an effect.
+
+When matching based on LINKID, reconstruct the LINKID using the A and B nodes:
+
+```
+;create linkid
+_ANode  = LTRIM(STR(dba.1.A[lp_linkid], 10, 0))
+_BNode  = LTRIM(STR(dba.1.B[lp_linkid], 10, 0))
+LINKID  = _ANode + '_' + _BNode
+```
+
+In order to get BSEARCH to work with LINKID, I also had to SORT on LINKID when reading in the two input files. I'm not sure why...
+
 # Errors
 
 ## F(168): String variable required
