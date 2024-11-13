@@ -67,6 +67,12 @@ LINKID  = _ANode + '_' + _BNode
 
 In order to get BSEARCH to work with LINKID, I also had to SORT on LINKID when reading in the two input files. I'm not sure why...
 
+## FILEI LINKI & CSV Files
+
+You can read in a csv file in a network program via the `FILEI LINKI` command. However, you must be careful. After a few hours of debugging, I realized that if values include spaces, the program will interpret them as delimiters -- instead of just using commas as delimiters. 
+
+The fix is unknown, since you can't specify what the delimiter is. Instead I avoided this mistake by reading in a dbf file instead.
+
 # Errors
 
 ## F(168): String variable required
