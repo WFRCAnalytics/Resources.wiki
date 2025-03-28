@@ -1,6 +1,6 @@
 # Py-Shiny
 
-**Py-Shiny** is a framework for building interactive web applications in pure Python using the [Shiny](https://shiny.posit.co/py/){target="_blank"} library by Posit.
+**Py-Shiny** is a framework for building interactive web applications in pure Python using the [Shiny](https://shiny.posit.co/py/) library by Posit.
 
 ## What is Py-Shiny?
 
@@ -16,9 +16,11 @@ If you know Python, you can build powerful, reactive, and interactive apps in mi
 
 - **Data-Focused:** Seamlessly integrate with Pandas, Plotly, Matplotlib, Altair, and other Python data tools.
 
+- **Mapping Support**: Create maps with ipyleaflet that can respond to user interactions.
+
 - **Easy Deployment:** Run locally, on servers, or deploy to WFRC's shiny app webspace.
 
-> Reactive programming connects inputs (like widgets) and outputs (like charts, text, or maps) so that when users interact with widgets (e.g., sliders, dropdowns), the underlying data updates, and any connected UI elements update automatically (e.g., graphs refresh, tables re-calculate). No need for manual callbacks or refresh logic...it's all reactive.
+> Reactive programming connects inputs (like widgets) and outputs (like charts, text, or maps) so that when users interact with widgets (e.g., sliders, dropdowns, maps), the underlying data updates, and any connected UI elements update automatically (e.g., graphs refresh, tables re-calculate). No need for manual callbacks or refresh logic...it's all reactive.
 
 
 ## Getting Started
