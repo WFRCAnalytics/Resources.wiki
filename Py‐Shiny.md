@@ -1,0 +1,139 @@
+# Py-Shiny
+
+**Py-Shiny** is a framework for building interactive web applications in pure Python using the [Shiny](https://shiny.posit.co/py/){target="_blank"} library by Posit.
+
+## What is Py-Shiny?
+
+Py-Shiny is a Python port of R's popular Shiny framework. You create web-based dashboards and applications **without needing to write JavaScript or HTML/CSS**.
+
+If you know Python, you can build powerful, reactive, and interactive apps in minutes.
+
+## Key Features
+
+- **Reactive Programming Model:** Build apps using reactive expressions and UI bindings.
+
+- **Native Python:** No need for HTML or JS (though you can integrate if you want to).
+
+- **Data-Focused:** Seamlessly integrate with Pandas, Plotly, Matplotlib, Altair, and other Python data tools.
+
+- **Easy Deployment:** Run locally, on servers, or deploy to WFRC's shiny app webspace.
+
+## Getting Started
+
+To install Py-Shiny:
+
+```bash
+pip install shiny
+```
+
+Run your first app:
+
+```bash
+shiny run --reload app.py
+```
+
+A minimal `app.py`:
+
+```python
+from shiny import App, ui, render
+
+app_ui = ui.page_fluid(
+    ui.input_slider("n", "Number of bins", 10, 100, 20),
+    ui.output_text_verbatim("txt")
+)
+
+def server(input, output, session):
+    @output
+    @render.text
+    def txt():
+        return f"Selected: {input.n()} bins"
+
+app = App(app_ui, server)
+```
+
+## Visual Studio Code Extension
+
+In Visual Studio Code, you can install the [Shiny extension] (https://marketplace.visualstudio.com/items?itemName=Posit.shiny)
+
+This will install an internal viewer, and debug functionality.
+
+## File Structure Recommendation
+
+```
+my-shiny-app/
+│
+├── app.py
+├── data/
+│   └── sample.csv
+├── static/
+│   └── style.css
+└── utils/
+    └── helpers.py
+```
+
+## Development Tips
+
+- Use `@render.plot`, `@render.text`, `@render.table`, etc. for output bindings.
+- Use `reactive.value()` or `reactive.effect()` for custom logic.
+- Structure code into UI, server, and utility functions for clarity.
+
+## Helpful Resources
+
+- <a href="https://shiny.posit.co/py/docs/" target="_blank">Shiny*  for Python Docs</a>
+- <a href="https://shiny.posit.co/py/gallery/" target="_blank">Py-Shiny Gallery</a>
+- <a href="https://shiny.posit.co/r/gallery/cheat-sheet/" target="_blank">Shiny Cheat Sheet (R, still useful!)</a>
+
+## Contribution Guidelines
+
+- Follow internal Python style guide (PEP8).
+- Keep UI components modular.
+- Document functions with docstrings.
+- Commit often; test locally before pushing.
+
+
+## Step-by-Step: Connect to WFRC ShinyApps.io Account in Python
+
+1. Install rsconnect-python: `pip install rsconnect-python`
+
+2. Get Your Account Info from ShinyApps.io
+
+   - Go to https://www.shinyapps.io/
+   - Log in to your account (shared wfrc account, see Chris for login information)
+   - Click your username → "Tokens"
+   - Click "Show" next to your token and secret
+   - Click the "With Python" tab
+   - Click Copy to clipboard
+
+    The token should look something like this: 
+    ```
+    rsconnect add --account <your-account-name> \
+                  --name <a-nickname-for-your-account> \
+                  --token <your-token> \
+                  --secret <your-secret>
+    ```
+
+3. Set Up the Account in Python
+
+In your terminal paste and run the connect script from previous step. This creates a local config file storing your credentials securely.
+
+4. Deploy Your App
+
+   Assuming your Py-Shiny app is in a folder (e.g., myapp/) and has an app.py, use the following syntax:
+
+   `rsconnect deploy shiny myapp/ --name my-first-app --title "My First Py-Shiny App"`
+
+   Options:
+
+   `--name`: the app's unique ID on ShinyApps.io (in URL)
+
+   `--title`: display title of the app
+
+   You can add `--python app.py` if the file name is something different.
+
+Your app should now be live at: `https://wfrc.shinyapps.io/<your-app-name>`
+
+
+
+
+# WFRC Shiny Apps
+[Bus Speeds Viewer](https://wfrc.org/bus-speeds-viewer/)
