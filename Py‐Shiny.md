@@ -55,7 +55,13 @@ app = App(app_ui, server)
 
 In Visual Studio Code, you can install the [Shiny extension] (https://marketplace.visualstudio.com/items?itemName=Posit.shiny)
 
-This will install an internal viewer, and debug functionality.
+- **Run & Preview Apps**: Launch Shiny apps directly in VS Code with built-in preview panel.
+- **Hot Reloading**: Automatically reloads the app on code changes.
+- **Intellisense Support**: Autocompletion and tooltips for Shiny functions (`input`, `output`, `render`, etc.).
+- **Easy Debugging**: One-click run/debug for Shiny apps from the editor.
+- **App Detection**: Identifies files containing Shiny `App()` instances and adds Run buttons.
+- **Environment Help**: Prompts to install missing Shiny dependencies.
+- **Markdown & HTML Support**: Syntax highlighting for UI code that mixes Python with HTML/Markdown.
 
 ## File Structure Recommendation
 
