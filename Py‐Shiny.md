@@ -18,6 +18,9 @@ If you know Python, you can build powerful, reactive, and interactive apps in mi
 
 - **Easy Deployment:** Run locally, on servers, or deploy to WFRC's shiny app webspace.
 
+> Reactive programming connects inputs (like widgets) and outputs (like charts, text, or maps) so that when users interact with widgets (e.g., sliders, dropdowns), the underlying data updates, and any connected UI elements update automatically (e.g., graphs refresh, tables re-calculate). No need for manual callbacks or refresh logic...it's all reactive.
+
+
 ## Getting Started
 
 To install Py-Shiny:
