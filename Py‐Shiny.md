@@ -29,12 +29,6 @@ To install Py-Shiny:
 pip install shiny
 ```
 
-Run your first app:
-
-```bash
-shiny run --reload app.py
-```
-
 A minimal `app.py`:
 
 ```python
@@ -52,6 +46,12 @@ def server(input, output, session):
         return f"Selected: {input.n()} bins"
 
 app = App(app_ui, server)
+```
+
+Run your first app:
+
+```bash
+shiny run --reload app.py
 ```
 
 ## Visual Studio Code Extension
