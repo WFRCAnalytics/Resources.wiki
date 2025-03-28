@@ -99,47 +99,53 @@ my-shiny-app/
 
 ## Step-by-Step: Connect to WFRC ShinyApps.io Account in Python
 
-1. Install rsconnect-python: `pip install rsconnect-python`
+**1. Install rsconnect-python: `pip install rsconnect-python`**
 
-2. Get Your Account Info from ShinyApps.io
+**2. Get Your Account Info from ShinyApps.io**
 
-   - Go to https://www.shinyapps.io/
-   - Log in to your account (shared wfrc account, see Chris for login information)
-   - Click your username → "Tokens"
-   - Click "Show" next to your token and secret
-   - Click the "With Python" tab
-   - Click Copy to clipboard
+- Go to https://www.shinyapps.io/
+- Log in to your account (shared wfrc account, see Chris for login information)
+- Click your username → "Tokens"
+- Click "Show" next to your token and secret
+- Click the "With Python" tab
+- Click Copy to clipboard 
 
-    The token should look something like this: 
-    ```
+The token should look something like this: 
+
+```
     rsconnect add --account <your-account-name> \
                   --name <a-nickname-for-your-account> \
                   --token <your-token> \
                   --secret <your-secret>
-    ```
+```
 
-3. Set Up the Account in Python
+**3. Set Up the Account in Python**
 
 In your terminal paste and run the connect script from previous step. This creates a local config file storing your credentials securely.
 
-4. Deploy Your App
+**4. Deploy Your App**
 
-   Assuming your Py-Shiny app is in a folder (e.g., myapp/) and has an app.py, use the following syntax:
+Assuming your Py-Shiny app is in a folder (e.g., myapp/) and has an app.py, use the following syntax:
 
-   `rsconnect deploy shiny myapp/ --name my-first-app --title "My First Py-Shiny App"`
+`rsconnect deploy shiny myapp/ --name my-first-app --title "My First Py-Shiny App"`
 
-   Options:
+Options:
 
-   `--name`: the app's unique ID on ShinyApps.io (in URL)
+`--name`: the app's unique ID on ShinyApps.io (in URL)
 
-   `--title`: display title of the app
+`--title`: display title of the app
 
-   You can add `--python app.py` if the file name is something different.
+You can add `--python app.py` if the file name is something different.
 
 Your app should now be live at: `https://wfrc.shinyapps.io/<your-app-name>`
 
 
 
+# Some WFRC Shiny Apps
 
-# WFRC Shiny Apps
+[2023 Utah Household Travel Survey](https://wfrc.shinyapps.io/2023-utah-household-travel-survey/)
+
 [Bus Speeds Viewer](https://wfrc.org/bus-speeds-viewer/)
+
+[CRT Boardings and Alightings](https://wfrc.shinyapps.io/apc-obs-board-alight/)
+
