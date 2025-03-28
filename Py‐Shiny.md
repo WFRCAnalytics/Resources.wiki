@@ -90,9 +90,10 @@ my-shiny-app/
 
 ## Helpful Resources
 
-- <a href="https://shiny.posit.co/py/docs/" target="_blank">Shiny*  for Python Docs</a>
+- <a href="https://shiny.posit.co/py/docs/overview.html" target="_blank">Py-Shiny Overview</a>
+- <a href="https://shiny.posit.co/py/templates/" target="_blank">Py-Shiny Templates</a>
 - <a href="https://shiny.posit.co/py/gallery/" target="_blank">Py-Shiny Gallery</a>
-- <a href="https://shiny.posit.co/r/gallery/cheat-sheet/" target="_blank">Shiny Cheat Sheet (R, still useful!)</a>
+- <a href="https://rstudio.github.io/cheatsheets/html/shiny-python.html" target="_blank">Shiny Cheat Sheet</a>
 
 ## Contribution Guidelines
 
