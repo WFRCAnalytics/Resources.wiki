@@ -56,18 +56,6 @@ Run your first app:
 shiny run --reload app.py
 ```
 
-## Visual Studio Code Extension
-
-In Visual Studio Code, you can install the [Shiny extension] (https://marketplace.visualstudio.com/items?itemName=Posit.shiny)
-
-- **Run & Preview Apps**: Launch Shiny apps directly in VS Code with built-in preview panel.
-- **Hot Reloading**: Automatically reloads the app on code changes.
-- **Intellisense Support**: Autocompletion and tooltips for Shiny functions (`input`, `output`, `render`, etc.).
-- **Easy Debugging**: One-click run/debug for Shiny apps from the editor.
-- **App Detection**: Identifies files containing Shiny `App()` instances and adds Run buttons.
-- **Environment Help**: Prompts to install missing Shiny dependencies.
-- **Markdown & HTML Support**: Syntax highlighting for UI code that mixes Python with HTML/Markdown.
-
 ## File Structure Recommendation
 
 ```
@@ -84,9 +72,16 @@ my-shiny-app/
 
 ## Development Tips
 
-- Use `@render.plot`, `@render.text`, `@render.table`, etc. for output bindings.
-- Use `reactive.value()` or `reactive.effect()` for custom logic.
-- Structure code into UI, server, and utility functions for clarity.
+* Display Output: Use `@render.plot`, `@render.text`, `@render.table`, etc. to show plots, text, tables, and more in your app.
+
+* React to Changes: Use reactive.value() to store values that can change, and reactive.effect() to run code when those values update.
+
+* Organize Your Code: Keep things clean by splitting your app into sections:
+  * ui for layout
+  * server for logic
+  * optional helper functions for reusability
+
+
 
 ## Helpful Resources
 
@@ -94,14 +89,6 @@ my-shiny-app/
 - [Py-Shiny Templates](https://shiny.posit.co/py/templates/)
 - [Py-Shiny Gallery](https://shiny.posit.co/py/gallery/)
 - [Shiny Cheat Sheet](https://rstudio.github.io/cheatsheets/html/shiny-python.html)
-
-## Contribution Guidelines
-
-- Follow internal Python style guide (PEP8).
-- Keep UI components modular.
-- Document functions with docstrings.
-- Commit often; test locally before pushing.
-
 
 ## Step-by-Step: Connect to WFRC ShinyApps.io Account in Python
 
@@ -145,7 +132,17 @@ You can add `--python app.py` if the file name is something different.
 
 Your app should now be live at: `https://wfrc.shinyapps.io/<your-app-name>`
 
+## Visual Studio Code Extension
 
+In Visual Studio Code, you can install the [Shiny extension] (https://marketplace.visualstudio.com/items?itemName=Posit.shiny)
+
+- **Run & Preview Apps**: Launch Shiny apps directly in VS Code with built-in preview panel.
+- **Hot Reloading**: Automatically reloads the app on code changes.
+- **Intellisense Support**: Autocompletion and tooltips for Shiny functions (`input`, `output`, `render`, etc.).
+- **Easy Debugging**: One-click run/debug for Shiny apps from the editor.
+- **App Detection**: Identifies files containing Shiny `App()` instances and adds Run buttons.
+- **Environment Help**: Prompts to install missing Shiny dependencies.
+- **Markdown & HTML Support**: Syntax highlighting for UI code that mixes Python with HTML/Markdown.
 
 # Some WFRC Shiny Apps
 
