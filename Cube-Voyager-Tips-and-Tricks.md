@@ -1,8 +1,8 @@
 # Model Crashes or Hang-up Issues
 
-## Looping to a *variable* number
+## Using variable outside specific module
 
-It can be difficult to loop through a *variable* number in voyager. I attempted to print out a variable from one matrix program into a block file, and then reference that variable from the block file later on -- but this didn't work outside a module. Instead, first define the *variable* in the matrix module like this:
+It is possible to access a variable declared inside a module, outside of that module. Originally, I attempted to print out a variable from one matrix program into a block file, and then reference that variable from the block file later on -- but this didn't work outside a module. Instead, first define the variable in the module like this (pay attention to LOG statement):
 
 ```
 ;set number of zones
@@ -10,7 +10,7 @@ _mt_zones_num = zone_idx
 LOG var=_mt_zones_num
 ```
 
-Once the *variable* number is set, you can reference it outside of a module later on. For example, in the following situation I loop to a high number (25) and then break out of the loop when the *variable* number is hit. Works like a charm.
+Once the variable is set, you can reference it outside of a module later on using the `MATRIX.variable` function. See below how I break out of a loop using this method.
 
 ```
 LOOP n=1,25
@@ -18,6 +18,7 @@ LOOP n=1,25
    RUN PGM=...(code here)
 ENDLOOP
 ```
+This trick is already being used in parts of the model (`1_Distribution.s`, `07_HBW_dest_choice.s`, and `11_MC_HBW_HBO_NHB_HBC.s`)
 
 
 
