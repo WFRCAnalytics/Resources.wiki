@@ -92,7 +92,9 @@ my-shiny-app/
 
 ## Step-by-Step: Connect to WFRC ShinyApps.io Account in Python
 
-**1. Install rsconnect-python: `pip install rsconnect-python`**
+**1. Inside python environment, install rsconnect-python and shiny libraries:**
+     `pip install rsconnect-python`
+     `pip install shiny`
 
 **2. Get Your Account Info from ShinyApps.io**
 
