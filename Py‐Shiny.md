@@ -118,9 +118,7 @@ In your terminal paste and run the connect script from previous step. This creat
 
 **4. Deploy Your App**
 
-Assuming your Py-Shiny app is in a folder (e.g., myapp/) and has an app.py, use the following syntax:
-
-`rsconnect deploy shiny myapp/ --name my-first-app --title "My First Py-Shiny App"`
+Run within app subfolder.  The app name is the subfolder name: `rsconnect deploy shiny -n wfrc .`
 
 Options:
 
