@@ -71,6 +71,7 @@ For content at the `src` level use full descriptions and at all other levels use
 | Term | Abbreviation | Example |
 |------|---------------|----------|
 | Household Travel Survey | `hts` | `prd_tdm_hts_2023` |
+| On-Board Survey | `obs` | `prd_tdm_obs_2023` |
 | Land Use | `lu` | `prd_abm_lu_2025` |
 | Personal Vehicle | `pv` | `ext_tdm_pv_2023` |
 | Commercial Vehicle | `cv` | `ext_tdm_cv_2023` |
