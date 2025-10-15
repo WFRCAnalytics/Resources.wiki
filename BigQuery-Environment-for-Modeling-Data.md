@@ -50,7 +50,7 @@ Each dataset name follows this structure:
 
 | Stage | Meaning | Description | Owned by |
 |---------|----------|--------------|-----------|
-| `src` | **Source** | Data ingested from external systems or raw sources (e.g., HTS survey, UDOT feeds, Locus exports). | WFRC / External system |
+| `src` | **Source** | Data ingested from external systems or raw sources (e.g., HTS survey, UDOT feeds, Locus exports). | External system |
 | `ext` | **External** | Consultant-delivered or partner-processed datasets not yet WFRC-final. | Consultant / Partner |
 | `prd` | **Production** | WFRC-approved, final datasets ready for modeling or publication. | WFRC |
 | `stg` | **Staging** | Temporary or intermediate processing steps (optional use). | WFRC |
