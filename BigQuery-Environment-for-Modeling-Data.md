@@ -14,7 +14,6 @@ This framework ensures that all modeling datasets—whether raw, consultant-deli
 - **Single Access Point:** All datasets are stored within a unified BigQuery project (`wfrc-modeling-data`), ensuring consistency, ease of maintenance, and streamlined collaboration.  
 - **Modular Design:** Each dataset represents a specific processing stage (`src_`, `ext_`, `prd_`), promoting clear lineage and simplified governance.  
 - **Persistent Views:** SQL-based views are centrally maintained and automatically propagate updates to all users, supporting consistent analytics across teams.
-- **Standardized Fields:** Derived fields (e.g., trip purposes, mode categories, geographic aggregations) are standardized and consistently applied across all TDM datasets to minimize redundancy.  
 - **Integrated Spatial Processing:** Spatial joins (e.g., TAZ assignments or coordinate-based joins) are applied centrally during preprocessing, preserving spatial integrity and reducing the need for repetitive spatial queries by users.  
 
 ### **Security and Governance**
