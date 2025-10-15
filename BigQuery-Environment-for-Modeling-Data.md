@@ -13,7 +13,9 @@ This framework ensures that all modeling datasets—whether raw, consultant-deli
 ### **Centralized Access and Data Management**
 - **Single Access Point:** All datasets are stored within a unified BigQuery project (`wfrc-modeling-data`), ensuring consistency, ease of maintenance, and streamlined collaboration.  
 - **Modular Design:** Each dataset represents a specific processing stage (`src_`, `ext_`, `prd_`), promoting clear lineage and simplified governance.  
-- **Persistent Views:** SQL-based views are centrally maintained and automatically propagate updates to all users, supporting consistent analytics across teams.  
+- **Persistent Views:** SQL-based views are centrally maintained and automatically propagate updates to all users, supporting consistent analytics across teams.
+- **Standardized Fields:** Derived fields (e.g., trip purposes, mode categories, geographic aggregations) are standardized and consistently applied across all TDM datasets to minimize redundancy.  
+- **Integrated Spatial Processing:** Spatial joins (e.g., TAZ assignments or coordinate-based joins) are applied centrally during preprocessing, preserving spatial integrity and reducing the need for repetitive spatial queries by users.  
 
 ### **Security and Governance**
 - **Role-Based Access Control (RBAC):** Access is governed by roles, restricting sensitive operations to authorized users and aligning with WFRC’s data governance standards.  
@@ -21,10 +23,6 @@ This framework ensures that all modeling datasets—whether raw, consultant-deli
 
 ### **Usability and Collaboration**
 - **Cross-Functional Accessibility:** Built for planners, analysts, and engineers alike—providing approachable yet powerful access to shared datasets.  
-- **Standardized Fields:** Derived fields (e.g., trip purposes, mode categories, geographic aggregations) are standardized and consistently applied across all TDM datasets to minimize redundancy.  
-- **Integrated Spatial Processing:** Spatial joins (e.g., TAZ assignments or coordinate-based joins) are applied centrally during preprocessing, preserving spatial integrity and reducing the need for repetitive spatial queries by users.  
-
-### **Ease of Access and Tools:**
 - **Web GUI Access:** Users can query, preview, and manage datasets directly through the **BigQuery web interface** in the Google Cloud Console—ideal for interactive analysis and data exploration without coding.  
 - **Python API Access:** Analysts and developers can connect using the **BigQuery Python client library**, supporting reproducible workflows, automated processing, and integration with Jupyter notebooks or other analytical pipelines.  
 - **Hybrid Use Case Support:** Both methods access the same datasets and permission structure, ensuring a unified and consistent environment across graphical and programmatic workflows.  
