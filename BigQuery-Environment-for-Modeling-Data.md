@@ -96,6 +96,6 @@ wfrc-modeling-data<br/>
 
 - Keep names lowercase and use underscores (_) as separators.
 - Include year when datasets are versioned or time-specific.
-- Use labels instead of longer names for metadata.
-- Add descriptions to every dataset for clarity.
+- Use descriptive names in source dataset for clarity.
+- Use abbreviations for descriptive names for production tables.
 - Never overwrite production (prd_) datasets — use new year/version.  ???? DO WE USE stg ????
