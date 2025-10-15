@@ -24,6 +24,11 @@ This framework ensures that all modeling datasets—whether raw, consultant-deli
 - **Standardized Fields:** Derived fields (e.g., trip purposes, mode categories, geographic aggregations) are standardized and consistently applied across all TDM datasets to minimize redundancy.  
 - **Integrated Spatial Processing:** Spatial joins (e.g., TAZ assignments or coordinate-based joins) are applied centrally during preprocessing, preserving spatial integrity and reducing the need for repetitive spatial queries by users.  
 
+### **Ease of Access and Tools:**
+- **Web GUI Access:** Users can query, preview, and manage datasets directly through the **BigQuery web interface** in the Google Cloud Console—ideal for interactive analysis and data exploration without coding.  
+- **Python API Access:** Analysts and developers can connect using the **BigQuery Python client library**, supporting reproducible workflows, automated processing, and integration with Jupyter notebooks or other analytical pipelines.  
+- **Hybrid Use Case Support:** Both methods access the same datasets and permission structure, ensuring a unified and consistent environment across graphical and programmatic workflows.  
+
 
 # Dataset Naming Convention
 
@@ -77,16 +82,17 @@ For content at the `src` level use full descriptions and at all other levels use
 | Commercial Vehicle | `cv` | `ext_tdm_cv_2023` |
 | Transportation Analysis Zone | `taz` | `prd_tdm_taz_2021` |
 
-## Example table structure
+## Example dataset structure
 
-wfrc-modeling-data
-├── src_rsg_household_travel_survey_2023
-├── src_locus_commercial_vehicle_2023
-├── ext_insight_cv_2023
-├── ext_utah_on_board_survey_2023
-├── prd_tdm_hts_2023
-├── prd_tdm_taz
+wfrc-modeling-data<br/>
+├── src_rsg_household_travel_survey_2023<br/>
+├── src_locus_commercial_vehicle_2023<br/>
+├── ext_insight_cv_2023<br/>
+├── ext_utah_on_board_survey_2023<br/>
+├── prd_tdm_hts_2023<br/>
+├── prd_tdm_taz<br/>
 ├── prd_abm_lu_2025
+
 
 ## Best Practices
 
