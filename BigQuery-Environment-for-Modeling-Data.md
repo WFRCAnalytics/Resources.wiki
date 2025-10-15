@@ -98,4 +98,4 @@ wfrc-modeling-data<br/>
 - Include year when datasets are versioned or time-specific.
 - Use descriptive names in source dataset for clarity.
 - Use abbreviations for descriptive names for production tables.
-- Never overwrite production (prd_) datasets — use another dataset for new year/version.
+- Never overwrite production (`prd`) datasets — use another dataset for new year/version.
