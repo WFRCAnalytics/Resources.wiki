@@ -5,22 +5,22 @@
 The WFRC BigQuery environment serves as the **centralized processing platform** for the agency’s modeling data, including preprocessing of the **2023 Household Travel Survey (HTS)** for **Travel Demand Model (TDM)** and related use cases.  
 This framework ensures that all modeling datasets—whether raw, consultant-delivered, or WFRC-produced—are **organized, consistent, and securely managed** in a single, scalable environment.
 
-### **Location and Infrastructure**
+## **Location and Infrastructure**
 - **Platform:** Google BigQuery — a SQL-based cloud data warehouse.  
 - **Purpose:** Hosts a unified environment for processing and storing survey and model data (e.g., HTS, TDM, ABM, and commercial vehicle datasets).  
 - **Architecture:** Cloud-native and modular, designed to scale and adapt without structural overhaul.  
 
-### **Centralized Access and Data Management**
+## **Centralized Access and Data Management**
 - **Single Access Point:** All datasets are stored within a unified BigQuery project (`wfrc-modeling-data`), ensuring consistency, ease of maintenance, and streamlined collaboration.  
 - **Modular Design:** Each dataset represents a specific processing stage (`src_`, `ext_`, `prd_`), promoting clear lineage and simplified governance.  
 - **Persistent Views:** SQL-based views are centrally maintained and automatically propagate updates to all users, supporting consistent analytics across teams.
 - **Integrated Spatial Processing:** Spatial joins (e.g., TAZ assignments or coordinate-based joins) are applied centrally during preprocessing, preserving spatial integrity and reducing the need for repetitive spatial queries by users.  
 
-### **Security and Governance**
+## **Security and Governance**
 - **Role-Based Access Control (RBAC):** Access is governed by roles, restricting sensitive operations to authorized users and aligning with WFRC’s data governance standards.  
 - **Protection of Sensitive Geolocation Data:** Personally identifiable location data (e.g., latitude/longitude, projected X/Y coordinates, Census block group IDs) is excluded from TDM-preprocessed tables to protect respondent privacy while preserving analytical utility.  
 
-### **Usability and Collaboration**
+## **Usability and Collaboration**
 - **Cross-Functional Accessibility:** Built for planners, analysts, and engineers alike—providing approachable yet powerful access to shared datasets.  
 - **Web GUI Access:** Users can query, preview, and manage datasets directly through the **BigQuery web interface** in the Google Cloud Console—ideal for interactive analysis and data exploration without coding.  
 - **Python API Access:** Analysts and developers can connect using the **BigQuery Python client library**, supporting reproducible workflows, automated processing, and integration with Jupyter notebooks or other analytical pipelines.  
